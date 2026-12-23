@@ -1,0 +1,125 @@
+{
+	"languages": [
+		{
+			"bundled": true,
+			"code": "vi",
+			"file": "lang_vi.json",
+			"name": "Tiếng Việt"
+		},
+		{
+			"bundled": true,
+			"code": "en",
+			"file": "lang_en.json",
+			"name": "English"
+		},
+		{
+			"bundled": false,
+			"code": "ko",
+			"file": "lang_ko.json",
+			"name": "한국어"
+		},
+		{
+			"bundled": false,
+			"code": "ja",
+			"file": "lang_ja.json",
+			"name": "日本語"
+		},
+		{
+			"bundled": false,
+			"code": "zh",
+			"file": "lang_zh.json",
+			"name": "简体中文"
+		},
+		{
+			"bundled": false,
+			"code": "es",
+			"file": "lang_es.json",
+			"name": "Español"
+		},
+		{
+			"bundled": false,
+			"code": "fr",
+			"file": "lang_fr.json",
+			"name": "Français"
+		},
+		{
+			"bundled": false,
+			"code": "de",
+			"file": "lang_de.json",
+			"name": "Deutsch"
+		},
+		{
+			"bundled": false,
+			"code": "it",
+			"file": "lang_it.json",
+			"name": "Italiano"
+		},
+		{
+			"bundled": false,
+			"code": "pt",
+			"file": "lang_pt.json",
+			"name": "Português (BR)"
+		},
+		{
+			"bundled": false,
+			"code": "ru",
+			"file": "lang_ru.json",
+			"name": "Русский"
+		},
+		{
+			"bundled": false,
+			"code": "ar",
+			"file": "lang_ar.json",
+			"name": "العربية"
+		},
+		{
+			"bundled": false,
+			"code": "th",
+			"file": "lang_th.json",
+			"name": "ไทย"
+		},
+		{
+			"bundled": false,
+			"code": "id",
+			"file": "lang_id.json",
+			"name": "Bahasa Indonesia"
+		},
+		{
+			"bundled": false,
+			"code": "ms",
+			"file": "lang_ms.json",
+			"name": "Bahasa Melayu"
+		},
+		{
+			"bundled": false,
+			"code": "lo",
+			"file": "lang_lo.json",
+			"name": "ລາວ"
+		},
+		{
+			"bundled": false,
+			"code": "hi",
+			"file": "lang_hi.json",
+			"name": "हिन्दी"
+		},
+		{
+			"bundled": false,
+			"code": "tr",
+			"file": "lang_tr.json",
+			"name": "Türkçe"
+		},
+		{
+			"bundled": false,
+			"code": "pl",
+			"file": "lang_pl.json",
+			"name": "Polski"
+		},
+		{
+			"bundled": false,
+			"code": "tl",
+			"file": "lang_tl.json",
+			"name": "Tagalog"
+		}
+	],
+	"version": 1
+}
